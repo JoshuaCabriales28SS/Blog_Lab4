@@ -1,0 +1,59 @@
+{
+    "posts" : [
+        {   
+            "usuario": "joshua.css",
+            "comentario": "Los chilaquiles son lo mejor",
+            "hashtags": [
+                "#comida",
+                "#chilaquiles"
+            ],
+            "user": "img/joshua.webp",
+            "img": "img/chilaquiles.jpg",
+            "likes": 0
+        },
+        {
+            "usuario": "_marlon.22_",
+            "comentario": "Leg Day is painful",
+            "hashtags": [
+                "#workout"
+            ],
+            "user": "img/marlon.jpg",
+            "img": "img/legday.webp",
+            "likes": 22
+        },
+        {
+            "usuario": "feer_crhz",
+            "comentario": "Mi nvidia 4050 no sirve",
+            "hashtags": [
+                "#nvidia",
+                "#gasto",
+                "#estafa"
+            ],
+            "user": "img/fernanda.webp",
+            "img": "img/4050.jpg",
+            "likes": 0
+        },
+        {
+            "usuario": "albeert_gr",
+            "comentario": "Compreen dolares, de nada",
+            "hashtags": [
+                "#dolar",
+                "#usa"
+            ],
+            "user": "img/beto.webp",
+            "img": "img/dolares.jpeg",
+            "likes": 0
+        },
+        {
+            "usuario": "ivonne.lemon",
+            "comentario": "La UAM es chida",
+            "hashtags": [
+                "#uam",
+                "#universidad"
+            ],
+            "user": "img/ivonne.jpg",
+            "img": "img/uam.jpg",
+            "likes": 0
+        }
+    ]
+}
